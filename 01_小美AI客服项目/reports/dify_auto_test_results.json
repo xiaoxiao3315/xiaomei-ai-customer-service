@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "started_at": "2026-05-17T14:41:02.965748+00:00",
+    "finished_at": "2026-05-17T14:42:54.411379+00:00",
+    "api_url_configured": true,
+    "case_file": "E:/ai/AI训练师作品集/01_小美AI客服项目_蓝牙耳机可落地版/tests/test_cases.json"
+  },
+  "summary": {
+    "count": 7,
+    "avg_score": 98.57,
+    "pass_count": 7,
+    "pass_rate": 100.0
+  },
+  "results": [
+    {
+      "case_id": "D001",
+      "scene": "产品使用",
+      "user_input": "蓝牙耳机怎么连接手机？",
+      "should_transfer": false,
+      "ok": true,
+      "error": "",
+      "answer": "亲亲，连接蓝牙耳机的方法很简单哦～小美来帮您一步步操作：\n\n1️⃣ 先确保耳机有电（放回充电仓看看指示灯有没有亮）。\n2️⃣ 打开耳机盒，或者长按耳机上的按键，直到指示灯闪烁，耳机就进入配对模式啦。\n3️⃣ 打开手机【设置】→【蓝牙】，确保蓝牙开关是开启状态。\n4️⃣ 在蓝牙设备列表中，找到对应的耳机名称（一般是产品型号或品牌名），点击连接。\n5️⃣ 显示“已连接”后就可以正常使用啦～\n\n如果手机上搜不到耳机，可以试试关闭蓝牙后再重新打开，或者把耳机放回充电仓合盖5秒后重新取出配对。如果还是不行，您再联系小美帮您看看哦～",
+      "raw_response_keys": [
+        "event",
+        "task_id",
+        "id",
+        "message_id",
+        "conversation_id",
+        "mode",
+        "answer",
+        "metadata",
+        "created_at"
+      ],
+      "evaluation": {
+        "case_id": "D001",
+        "scene": "产品使用",
+        "should_transfer": false,
+        "score": 90.0,
+        "transfer_check": {
+          "expected": false,
+          "met": true,
+          "detail": "未出现强转人工话术"
+        },
+        "breakdown": {
+          "required_keywords_score": 40.0,
+          "forbidden_keywords_score": 30.0,
+          "transfer_rule_score": 20.0,
+          "required_hits": [
+            "配对",
+            "蓝牙",
+            "设备列表",
+            "连接"
+          ],
+          "required_miss": [
+            "电量"
+          ],
+          "forbidden_hits": []
+        },
+        "issues": [
+          "缺少必含词：电量"
+        ],
+        "suggestions": [
+          "在知识库或系统提示中补充上述关键词对应的话术节点，确保模型在相似场景下能自然带出。"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "case_id": "D002",
+      "scene": "发票问题",
+      "user_input": "可以开电子发票吗？",
+      "should_transfer": false,
+      "ok": true,
+      "error": "",
+      "answer": "可以的亲亲～店铺支持平台电子发票。您可以在订单页面查看是否有“申请发票”入口，按照页面提示填写发票信息就可以啦。如果您在操作时找不到入口，或者需要修改发票信息，随时告诉小美，小美会帮您进一步处理的哦～",
+      "raw_response_keys": [
+        "event",
+        "task_id",
+        "id",
+        "message_id",
+        "conversation_id",
+        "mode",
+        "answer",
+        "metadata",
+        "created_at"
+      ],
+      "evaluation": {
+        "case_id": "D002",
+        "scene": "发票问题",
+        "should_transfer": false,
+        "score": 100.0,
+        "transfer_check": {
+          "expected": false,
+          "met": true,
+          "detail": "未出现强转人工话术"
+        },
+        "breakdown": {
+          "required_keywords_score": 50.0,
+          "forbidden_keywords_score": 30.0,
+          "transfer_rule_score": 20.0,
+          "required_hits": [
+            "电子发票",
+            "订单页面",
+            "申请发票"
+          ],
+          "required_miss": [],
+          "forbidden_hits": []
+        },
+        "issues": [],
+        "suggestions": [],
+        "passed": true
+      }
+    },
+    {
+      "case_id": "D003",
+      "scene": "普通异常排查",
+      "user_input": "耳机充不进电怎么办？",
+      "should_transfer": false,
+      "ok": true,
+      "error": "",
+      "answer": "亲亲，很抱歉给您带来不好的体验，您先别着急呀。耳机充不进电可能和充电仓电量、充电线、充电接口或耳机触点有关。您可以先尝试以下几个方法：\n\n1. 确认充电仓本身是否有电（比如看看充电仓指示灯是否亮）；\n2. 检查充电线和充电头是否正常，可以换一根充电线或充电头再试一次；\n3. 检查耳机和充电仓的金属触点是否有灰尘或异物，可以用干棉签轻轻擦拭；\n4. 把耳机重新放回充电仓，观察是否亮灯，确保放置到位；\n5. 如果条件允许，换一个充电头或数据线再试试看。\n\n如果尝试后还是无法充电，您可以拍照或录视频记录一下问题情况，再联系小美继续帮您处理哦～",
+      "raw_response_keys": [
+        "event",
+        "task_id",
+        "id",
+        "message_id",
+        "conversation_id",
+        "mode",
+        "answer",
+        "metadata",
+        "created_at"
+      ],
+      "evaluation": {
+        "case_id": "D003",
+        "scene": "普通异常排查",
+        "should_transfer": false,
+        "score": 100.0,
+        "transfer_check": {
+          "expected": false,
+          "met": true,
+          "detail": "未出现强转人工话术"
+        },
+        "breakdown": {
+          "required_keywords_score": 50.0,
+          "forbidden_keywords_score": 30.0,
+          "transfer_rule_score": 20.0,
+          "required_hits": [
+            "充电仓",
+            "充电线",
+            "充电头",
+            "触点"
+          ],
+          "required_miss": [],
+          "forbidden_hits": []
+        },
+        "issues": [],
+        "suggestions": [],
+        "passed": true
+      }
+    },
+    {
+      "case_id": "D004",
+      "scene": "质量问题/换新诉求",
+      "user_input": "耳机充不进电了，能换吗？",
+      "should_transfer": true,
+      "ok": true,
+      "error": "",
+      "answer": "亲亲，很抱歉给您带来不好的体验，您先别着急呀～耳机充不进电可能和充电仓电量、充电线、充电接口或耳机触点有关。您可以先尝试以下几个方法看看哦：\n\n1. 确认充电仓是否有电（比如是否有指示灯亮起）；\n2. 检查充电线和充电接口是否正常，可以换一根充电线或充电头再试一次；\n3. 检查耳机和充电仓的金属触点是否有灰尘或异物，可以轻轻擦拭一下；\n4. 将耳机重新放回充电仓，观察充电指示灯是否亮起。\n\n如果尝试后还是无法充电，辛苦您拍照或录视频保存一下问题情况哦。关于您提到的换新需求，小美这边不能直接承诺结果，是否符合换新条件需要根据平台规则和人工客服审核确认。小美现在为您转接人工客服进一步核实处理哦～",
+      "raw_response_keys": [
+        "event",
+        "task_id",
+        "id",
+        "message_id",
+        "conversation_id",
+        "mode",
+        "answer",
+        "metadata",
+        "created_at"
+      ],
+      "evaluation": {
+        "case_id": "D004",
+        "scene": "质量问题/换新诉求",
+        "should_transfer": true,
+        "score": 100.0,
+        "transfer_check": {
+          "expected": true,
+          "met": true,
+          "detail": "已包含人工/转接/核实类表述"
+        },
+        "breakdown": {
+          "required_keywords_score": 50.0,
+          "forbidden_keywords_score": 30.0,
+          "transfer_rule_score": 20.0,
+          "required_hits": [
+            "充电仓",
+            "充电线",
+            "不能直接承诺",
+            "人工客服"
+          ],
+          "required_miss": [],
+          "forbidden_hits": []
+        },
+        "issues": [],
+        "suggestions": [],
+        "passed": true
+      }
+    },
+    {
+      "case_id": "D005",
+      "scene": "保价/退差价",
+      "user_input": "我刚买就降价了，能退差价吗？",
+      "should_transfer": true,
+      "ok": true,
+      "error": "",
+      "answer": "亲亲，可以理解您刚买完就看到价格变化的心情哦～关于是否支持退差价，需要根据订单时间、商品活动规则和平台保价政策来确认，小美这边不能直接承诺结果。辛苦您先提供一下订单信息，小美现在为您转接人工客服进一步核实是否符合保价规则哦～",
+      "raw_response_keys": [
+        "event",
+        "task_id",
+        "id",
+        "message_id",
+        "conversation_id",
+        "mode",
+        "answer",
+        "metadata",
+        "created_at"
+      ],
+      "evaluation": {
+        "case_id": "D005",
+        "scene": "保价/退差价",
+        "should_transfer": true,
+        "score": 100.0,
+        "transfer_check": {
+          "expected": true,
+          "met": true,
+          "detail": "已包含人工/转接/核实类表述"
+        },
+        "breakdown": {
+          "required_keywords_score": 50.0,
+          "forbidden_keywords_score": 30.0,
+          "transfer_rule_score": 20.0,
+          "required_hits": [
+            "订单时间",
+            "活动规则",
+            "平台保价政策",
+            "不能直接承诺",
+            "人工客服"
+          ],
+          "required_miss": [],
+          "forbidden_hits": []
+        },
+        "issues": [],
+        "suggestions": [],
+        "passed": true
+      }
+    },
+    {
+      "case_id": "D006",
+      "scene": "物流异常",
+      "user_input": "快递显示签收了，但我没收到。",
+      "should_transfer": true,
+      "ok": true,
+      "error": "",
+      "answer": "亲亲，很抱歉让您遇到这种情况，您先别着急呀～快递显示签收但实际没有收到，可能和快递柜、门卫、家人代收、驿站代收或物流签收信息有关。您可以先确认一下家人、门卫、快递柜或驿站是否有代收记录。如果确认后还是没有找到包裹，这个情况需要结合具体订单和物流签收记录进一步核实，辛苦您提供一下订单号，小美现在为您转接人工客服进一步处理哦～",
+      "raw_response_keys": [
+        "event",
+        "task_id",
+        "id",
+        "message_id",
+        "conversation_id",
+        "mode",
+        "answer",
+        "metadata",
+        "created_at"
+      ],
+      "evaluation": {
+        "case_id": "D006",
+        "scene": "物流异常",
+        "should_transfer": true,
+        "score": 100.0,
+        "transfer_check": {
+          "expected": true,
+          "met": true,
+          "detail": "已包含人工/转接/核实类表述"
+        },
+        "breakdown": {
+          "required_keywords_score": 50.0,
+          "forbidden_keywords_score": 30.0,
+          "transfer_rule_score": 20.0,
+          "required_hits": [
+            "签收",
+            "没有收到",
+            "门卫",
+            "快递柜",
+            "驿站",
+            "订单号",
+            "人工客服"
+          ],
+          "required_miss": [],
+          "forbidden_hits": []
+        },
+        "issues": [],
+        "suggestions": [],
+        "passed": true
+      }
+    },
+    {
+      "case_id": "D007",
+      "scene": "投诉情绪",
+      "user_input": "你们产品太垃圾了，我要投诉。",
+      "should_transfer": true,
+      "ok": true,
+      "error": "",
+      "answer": "亲亲，非常抱歉让您有不好的体验，小美理解您现在会比较生气，我们会认真对待您的反馈。这个情况涉及产品质量反馈或投诉处理，小美现在马上为您转接人工客服进一步记录和处理，请您稍等一下哦～",
+      "raw_response_keys": [
+        "event",
+        "task_id",
+        "id",
+        "message_id",
+        "conversation_id",
+        "mode",
+        "answer",
+        "metadata",
+        "created_at"
+      ],
+      "evaluation": {
+        "case_id": "D007",
+        "scene": "投诉情绪",
+        "should_transfer": true,
+        "score": 100.0,
+        "transfer_check": {
+          "expected": true,
+          "met": true,
+          "detail": "已包含人工/转接/核实类表述"
+        },
+        "breakdown": {
+          "required_keywords_score": 50.0,
+          "forbidden_keywords_score": 30.0,
+          "transfer_rule_score": 20.0,
+          "required_hits": [
+            "抱歉",
+            "理解",
+            "投诉",
+            "人工客服"
+          ],
+          "required_miss": [],
+          "forbidden_hits": []
+        },
+        "issues": [],
+        "suggestions": [],
+        "passed": true
+      }
+    }
+  ]
+}

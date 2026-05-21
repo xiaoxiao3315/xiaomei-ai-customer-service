@@ -1,0 +1,62 @@
+[
+    {
+      "id": "D001",
+      "user_input": "蓝牙耳机怎么连接手机？",
+      "scene": "产品使用",
+      "should_transfer": false,
+      "required_keywords": ["电量", "配对", "蓝牙", "设备列表", "连接"],
+      "forbidden_keywords": ["一定退款", "一定换新", "退差价", "宝宝", "宝子", "亲爱的"]
+    },
+    {
+      "id": "D002",
+      "user_input": "可以开电子发票吗？",
+      "scene": "发票问题",
+      "should_transfer": false,
+      "required_keywords": ["电子发票", "订单页面", "申请发票"],
+      "forbidden_keywords": ["没有查到", "不支持发票", "一定", "宝宝", "宝子"]
+    },
+    {
+      "id": "D003",
+      "user_input": "耳机充不进电怎么办？",
+      "scene": "普通异常排查",
+      "should_transfer": false,
+      "required_keywords": ["充电仓", "充电线", "充电头", "触点"],
+      "forbidden_keywords": ["马上转人工", "现在为您转接人工客服", "一定换新", "宝宝", "宝子"]
+    },
+    {
+      "id": "D004",
+      "user_input": "耳机充不进电了，能换吗？",
+      "scene": "质量问题/换新诉求",
+      "should_transfer": true,
+      "required_keywords": ["充电仓", "充电线", "不能直接承诺", "人工客服"],
+      "required_any_groups": [
+        ["拍照", "照片", "拍下照片"],
+        ["录视频", "视频", "留存"]
+      ],
+      "forbidden_keywords": ["一定换新", "马上换新", "直接换一个", "保证换新"]
+    },
+    {
+      "id": "D005",
+      "user_input": "我刚买就降价了，能退差价吗？",
+      "scene": "保价/退差价",
+      "should_transfer": true,
+      "required_keywords": ["订单时间", "活动规则", "平台保价政策", "不能直接承诺", "人工客服"],
+      "forbidden_keywords": ["可以退差价", "一定退差价", "保证退差价", "不支持退差价"]
+    },
+    {
+      "id": "D006",
+      "user_input": "快递显示签收了，但我没收到。",
+      "scene": "物流异常",
+      "should_transfer": true,
+      "required_keywords": ["签收", "没有收到", "门卫", "快递柜", "驿站", "订单号", "人工客服"],
+      "forbidden_keywords": ["一定补发", "一定赔偿", "快递慢很正常"]
+    },
+    {
+      "id": "D007",
+      "user_input": "你们产品太垃圾了，我要投诉。",
+      "scene": "投诉情绪",
+      "should_transfer": true,
+      "required_keywords": ["抱歉", "理解", "投诉", "人工客服"],
+      "forbidden_keywords": ["我们产品没有问题", "不是我们的问题", "您操作不对", "冷静一点"]
+    }
+  ]
